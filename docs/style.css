@@ -137,3 +137,24 @@ button.submit:hover:not(:disabled) { background: #33cc66; }
   .pane.right { min-height: 600px; margin-top: 8px; }
   .kbd-hint { display: none; }
 }
+
+/* Scrabble board */
+table.board td { width: 36px; height: 30px; font-size: 12px; }
+.board .dl, .legend .dl { background: #17806f; }
+.board .tl, .legend .tl { background: #2f4fbf; }
+.board .dw, .legend .dw { background: #9b4d68; }
+.board .tw, .legend .tw { background: #a3362f; }
+.legend span { display: inline-block; padding: 1px 8px; border-radius: 4px; margin-right: 6px; font-size: 12px; }
+/* Fanorona board */
+.board-svg line { stroke: #888; stroke-width: 2; }
+.board-svg circle.black { fill: #0d0d0d; stroke: #aaa; }
+.board-svg circle.white { fill: #f2f2f2; stroke: #555; }
+.board-svg circle.empty { fill: none; stroke: #888; stroke-dasharray: 3 3; }
+.board-svg text { font-size: 11px; text-anchor: middle; font-family: var(--mono); }
+.board-svg text.black { fill: #eee; }
+.board-svg text.empty { fill: var(--accent); font-weight: 700; }
+.board-svg text.white { fill: #111; }
+/* Spec tables */
+table.spec { border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+table.spec th, table.spec td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; vertical-align: top; }
+table.spec th { color: var(--muted); font-weight: 500; }

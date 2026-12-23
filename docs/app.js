@@ -2,6 +2,7 @@
   "use strict";
 
   const PROBLEMS = window.PROBLEMS;
+  const extraTests = (p) => (window.EXTRA_TESTS && window.EXTRA_TESTS[p.id]) || [];
   const TIME_LIMIT_MS = 10000;
   const $ = (id) => document.getElementById(id);
   const esc = (s) =>
@@ -158,7 +159,7 @@
 <b>Output:</b> ${esc(s.output.includes("\n") ? "\n" + s.output : s.output)}</div>`).join("")}
         <p class="muted">Write <code>def ${p.func}(line: str)</code>. It is called once per test case with the raw input line.
         Return lists are compared one item per line. Use <code>print()</code> freely for debugging — it shows up as stdout.</p>
-        <p class="muted"><b>Run</b> = ${p.samples.length} sample case(s). <b>Submit</b> = samples + ${p.tests.length} official test case(s).</p>`;
+        <p class="muted"><b>Run</b> = ${p.samples.length} sample case(s). <b>Submit</b> = samples + ${p.tests.length} official test case(s) + ${extraTests(p).length} extra case(s).</p>`;
     } else if (tab === "hints") {
       body.innerHTML = `<h2>Hints</h2>` + p.hints.map((h, i) =>
         `<details class="hint"><summary>Hint ${i + 1}</summary><div>${esc(h)}</div></details>`).join("");
@@ -227,7 +228,7 @@
   async function runCases(submit) {
     if (!current || busy || !pyReady) return;
     const problem = current;
-    const cases = submit ? [...problem.samples, ...problem.tests] : problem.samples;
+    const cases = submit ? [...problem.samples, ...problem.tests, ...extraTests(problem)] : problem.samples;
     busy = true;
     updateButtons();
     $("console-body").innerHTML = `<p><span class="spinner"></span>${submit ? "Judging" : "Running"}…</p>`;
@@ -264,7 +265,8 @@
 
     const title = all ? "Accepted" : anyError ? "Runtime Error" : "Wrong Answer";
     const nSamples = problem.samples.length;
-    const label = (i) => (i < nSamples ? `Case ${i + 1}` : `Test ${i - nSamples + 1}`);
+    const nOfficial = nSamples + problem.tests.length;
+    const label = (i) => (i < nSamples ? `Case ${i + 1}` : i < nOfficial ? `Test ${i - nSamples + 1}` : `Extra ${i - nOfficial + 1}`);
     const firstFail = results.findIndex((r) => !r.passed);
 
     out.innerHTML = `

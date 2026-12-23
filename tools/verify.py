@@ -12,18 +12,20 @@ DOCS = ROOT / "docs"
 
 dump = subprocess.run(
     ["node", "-e",
-     "global.window={}; require(process.argv[1]); console.log(JSON.stringify(window.PROBLEMS))",
-     str(DOCS / "problems.js")],
+     "global.window={}; require(process.argv[1]); require(process.argv[2]);"
+     " console.log(JSON.stringify({problems: window.PROBLEMS, extra: window.EXTRA_TESTS}))",
+     str(DOCS / "problems.js"), str(DOCS / "extra-tests.js")],
     capture_output=True, text=True, check=True,
 )
-problems = json.loads(dump.stdout)
+data = json.loads(dump.stdout)
+problems, extra = data["problems"], data["extra"]
 
 harness = {}
 exec((DOCS / "harness.py").read_text(encoding="utf-8"), harness)
 
 ok = True
 for p in problems:
-    cases = p["samples"] + p["tests"]
+    cases = p["samples"] + p["tests"] + extra.get(p["id"], [])
     res = json.loads(harness["run"](p["solution"], p["func"], json.dumps(cases)))
     if "fatal" in res:
         print(f"FAIL {p['id']}: {res['fatal']}")
