@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACSL Junior Practice</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">ACSL<span>Code</span></a>
+    <nav><a href="#/">Problems</a></nav>
+    <div class="runtime" id="runtime"><span class="dot loading"></span><span id="runtime-text">Loading Python…</span></div>
+  </header>
+
+  <!-- Problem list -->
+  <main id="list-view" class="list-view" hidden>
+    <section class="hero">
+      <h1>ACSL Junior Division practice</h1>
+      <p>Past ACSL programming problems. Write a Python <code>solve(line)</code> function,
+         <b>Run</b> it against the samples, then <b>Submit</b> against the official test data.
+         Python runs right in your browser — nothing to install.</p>
+      <div class="progress" id="progress"></div>
+    </section>
+    <table class="problem-table">
+      <thead><tr><th>Status</th><th>Title</th><th>Contest</th><th>Difficulty</th><th>Topics</th></tr></thead>
+      <tbody id="problem-rows"></tbody>
+    </table>
+  </main>
+
+  <!-- Problem workspace -->
+  <main id="problem-view" class="workspace" hidden>
+    <section class="pane left">
+      <div class="tabs" id="left-tabs">
+        <button data-tab="description" class="active">Description</button>
+        <button data-tab="hints">Hints</button>
+        <button data-tab="solution">Solution</button>
+      </div>
+      <div class="pane-body" id="left-body"></div>
+    </section>
+
+    <div class="splitter" id="splitter"></div>
+
+    <section class="pane right">
+      <div class="editor-bar">
+        <span class="lang">Python 3</span>
+        <span class="spacer"></span>
+        <button class="ghost" id="reset-btn" title="Reset to starter code">Reset</button>
+      </div>
+      <div class="editor-wrap"><textarea id="editor"></textarea></div>
+      <div class="console">
+        <div class="console-bar">
+          <span class="console-title">Test Result</span>
+          <span class="spacer"></span>
+          <span class="kbd-hint">Ctrl+Enter run · Ctrl+Shift+Enter submit</span>
+          <button class="run" id="run-btn" disabled>Run</button>
+          <button class="submit" id="submit-btn" disabled>Submit</button>
+        </div>
+        <div class="console-body" id="console-body">
+          <p class="muted">Run your code to see results here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">Problems from the American Computer Science League (ACSL) Junior Division, used for practice.</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
+  <script src="problems.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
