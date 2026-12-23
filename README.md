@@ -1,5 +1,7 @@
 # ACSL_junior_prepair
 
+### ▶ [Try it online: victor-wind.github.io/ACSL_junior_prepair](https://victor-wind.github.io/ACSL_junior_prepair/)
+
 A LeetCode-style practice site for past **ACSL Junior Division** programming problems.
 Write a Python `solve(line)` function in the browser, **Run** it on the sample cases and
 **Submit** it against the official test data. Python runs client-side with
