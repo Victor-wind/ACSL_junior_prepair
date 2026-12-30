@@ -93,7 +93,7 @@
   // ---------- list view ----------
   function showList() {
     current = null;
-    document.title = "ACSL Junior Practice";
+    document.title = "ACSL Intermediate Practice";
     $("problem-view").hidden = true;
     $("list-view").hidden = false;
     let solved = 0;
@@ -125,7 +125,7 @@
   function showProblem(problem) {
     current = problem;
     solutionRevealed = false;
-    document.title = problem.title + " – ACSL Junior Practice";
+    document.title = problem.title + " – ACSL Intermediate Practice";
     $("list-view").hidden = true;
     $("problem-view").hidden = false;
     setLeftTab("description");
@@ -151,19 +151,26 @@
           <span class="pill diff-${p.difficulty}">${p.difficulty}</span>
           <span class="pill">${esc(p.contest)}</span>
           ${status === "solved" ? '<span class="pill status-ok">✔ Solved</span>' : ""}
+          ${p.unverified ? '<span class="pill unverified" title="The official answers could not be reproduced from the statement">Unverified data</span>' : ""}
         </div>
         ${p.description}
         <h4>Examples</h4>
         ${p.samples.map((s, i) => `<div class="example"><b>Example ${i + 1}</b>
 <b>Input:</b>  ${esc(JSON.stringify(s.input))}
 <b>Output:</b> ${esc(s.output.includes("\n") ? "\n" + s.output : s.output)}</div>`).join("")}
-        <p class="muted">Write <code>def ${p.func}(line: str)</code>. It is called once per test case with the raw input line.
+        <p class="muted">Write <code>def ${p.func}(data: str)</code>. It is called once per test case; "On this site" above says what <code>data</code> holds.
         Return lists are compared one item per line. Use <code>print()</code> freely for debugging — it shows up as stdout.</p>
-        <p class="muted"><b>Run</b> = ${p.samples.length} sample case(s). <b>Submit</b> = samples + ${p.tests.length} official test case(s) + ${extraTests(p).length} extra case(s).</p>`;
+        <p class="muted"><b>Run</b> = ${p.samples.length} sample case(s). <b>Submit</b> = samples + ${p.tests.length} official test case(s)${extraTests(p).length ? ` + ${extraTests(p).length} extra case(s)` : ""}.</p>`;
     } else if (tab === "hints") {
       body.innerHTML = `<h2>Hints</h2>` + p.hints.map((h, i) =>
         `<details class="hint"><summary>Hint ${i + 1}</summary><div>${esc(h)}</div></details>`).join("");
     } else {
+      if (!p.solution) {
+        body.innerHTML = `<h2>Reference solution</h2><p class="muted">There is no reference solution for this problem yet:
+          the official answers could not be reproduced from the written rules. See the notes at the end of the description.</p>`;
+        body.scrollTop = 0;
+        return;
+      }
       body.innerHTML = solutionRevealed
         ? `<h2>Reference solution</h2><pre class="code-block cm-s-material-darker" id="sol-code"></pre>
            <button class="ghost" id="copy-sol">Load into editor</button>`
