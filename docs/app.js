@@ -148,7 +148,6 @@
         <h2>${PROBLEMS.indexOf(p) + 1}. ${esc(p.title)}</h2>
         <div class="meta">
           <span class="pill diff-${p.difficulty}">${p.difficulty}</span>
-          <span class="pill">${esc(p.contest)}</span>
           ${status === "solved" ? '<span class="pill status-ok">✔ Solved</span>' : ""}
           ${p.unverified ? '<span class="pill unverified" title="The official answers could not be reproduced from the statement">Unverified data</span>' : ""}
         </div>

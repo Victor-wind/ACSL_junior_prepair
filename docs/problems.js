@@ -3,7 +3,6 @@ window.PROBLEMS = [
  {
   "id": "number-transformation-2019",
   "title": "Number Transformation",
-  "contest": "2019-2020 · Contest #1",
   "difficulty": "Easy",
   "tags": [
    "Math",
@@ -65,7 +64,6 @@ window.PROBLEMS = [
  {
   "id": "sameness-2019",
   "title": "Sameness",
-  "contest": "2019-2020 · Contest #2",
   "difficulty": "Hard",
   "tags": [
    "String",
@@ -127,7 +125,6 @@ window.PROBLEMS = [
  {
   "id": "veitch-2019",
   "title": "Veitch",
-  "contest": "2019-2020 · Contest #3",
   "difficulty": "Medium",
   "tags": [
    "Boolean Algebra",
@@ -209,7 +206,6 @@ window.PROBLEMS = [
  {
   "id": "patolli-2019",
   "title": "Patolli",
-  "contest": "2019-2020 · Contest #4",
   "difficulty": "Hard",
   "tags": [
    "Simulation",
@@ -272,7 +268,6 @@ window.PROBLEMS = [
  {
   "id": "spot-the-y-2019",
   "title": "Spot the Y",
-  "contest": "2019-2020 · Finals #1",
   "difficulty": "Medium",
   "tags": [
    "Grid",
@@ -338,7 +333,6 @@ window.PROBLEMS = [
  {
   "id": "passort-2019",
   "title": "Passort",
-  "contest": "2019-2020 · Finals #2",
   "difficulty": "Medium",
   "tags": [
    "Sorting",
@@ -397,7 +391,6 @@ window.PROBLEMS = [
  {
   "id": "syllables-2019",
   "title": "Syllables",
-  "contest": "2019-2020 · Finals #3",
   "difficulty": "Medium",
   "tags": [
    "String"
@@ -471,7 +464,6 @@ window.PROBLEMS = [
  {
   "id": "family-tree-2019",
   "title": "Family Tree",
-  "contest": "2019-2020 · Finals #4",
   "difficulty": "Hard",
   "tags": [
    "Graph",
@@ -496,7 +488,6 @@ window.PROBLEMS = [
  {
   "id": "digit-reassembly-2018",
   "title": "Digit Reassembly",
-  "contest": "2018-2019 · Contest #1",
   "difficulty": "Easy",
   "tags": [
    "String",
@@ -526,7 +517,6 @@ window.PROBLEMS = [
  {
   "id": "diff-2018",
   "title": "Diff",
-  "contest": "2018-2019 · Contest #2",
   "difficulty": "Medium",
   "tags": [
    "String"
@@ -587,7 +577,6 @@ window.PROBLEMS = [
  {
   "id": "stretch-2018",
   "title": "Stretch",
-  "contest": "2018-2019 · Contest #3",
   "difficulty": "Hard",
   "tags": [
    "Grid",
@@ -642,7 +631,6 @@ window.PROBLEMS = [
  {
   "id": "prefix-evaluation-2018",
   "title": "Prefix Evaluation",
-  "contest": "2018-2019 · Contest #4",
   "difficulty": "Easy",
   "tags": [
    "Recursion",
@@ -704,7 +692,6 @@ window.PROBLEMS = [
  {
   "id": "patience-2018",
   "title": "Patience",
-  "contest": "2018-2019 · Finals #1",
   "difficulty": "Medium",
   "tags": [
    "Simulation",
@@ -778,7 +765,6 @@ window.PROBLEMS = [
  {
   "id": "stretch-finals-2018",
   "title": "Stretch (Finals)",
-  "contest": "2018-2019 · Finals #2",
   "difficulty": "Hard",
   "tags": [
    "Grid",
@@ -845,7 +831,6 @@ window.PROBLEMS = [
  {
   "id": "time-2018",
   "title": "Time",
-  "contest": "2018-2019 · Finals #3",
   "difficulty": "Medium",
   "tags": [
    "Math",
@@ -919,7 +904,6 @@ window.PROBLEMS = [
  {
   "id": "digit-expression-2018",
   "title": "Digit Expression",
-  "contest": "2018-2019 · Finals #4",
   "difficulty": "Hard",
   "tags": [
    "Brute Force",
@@ -993,7 +977,6 @@ window.PROBLEMS = [
  {
   "id": "pretty-print-2018",
   "title": "Pretty Print",
-  "contest": "2018-2019 · Finals #5",
   "difficulty": "Medium",
   "tags": [
    "String",
@@ -1063,7 +1046,6 @@ window.PROBLEMS = [
  {
   "id": "ninety-nine-2017",
   "title": "Ninety-Nine",
-  "contest": "2017-2018 · Contest #1",
   "difficulty": "Medium",
   "tags": [
    "Simulation",
@@ -1125,7 +1107,6 @@ window.PROBLEMS = [
  {
   "id": "enclosure-2017",
   "title": "Enclosure",
-  "contest": "2017-2018 · Contest #2",
   "difficulty": "Hard",
   "tags": [
    "String",
@@ -1188,7 +1169,6 @@ window.PROBLEMS = [
  {
   "id": "walk-2017",
   "title": "Walk",
-  "contest": "2017-2018 · Contest #3",
   "difficulty": "Hard",
   "tags": [
    "Grid",
@@ -1251,7 +1231,6 @@ window.PROBLEMS = [
  {
   "id": "duplicates-2017",
   "title": "Duplicates",
-  "contest": "2017-2018 · Contest #4",
   "difficulty": "Medium",
   "tags": [
    "Array",
@@ -1281,7 +1260,6 @@ window.PROBLEMS = [
  {
   "id": "pattern-2017",
   "title": "Pattern",
-  "contest": "2017-2018 · Finals #1",
   "difficulty": "Medium",
   "tags": [
    "Grid",
@@ -1339,7 +1317,6 @@ window.PROBLEMS = [
  {
   "id": "compressed-arrays-2017",
   "title": "Compressed Arrays",
-  "contest": "2017-2018 · Finals #2",
   "difficulty": "Medium",
   "tags": [
    "Sorting",
@@ -1401,7 +1378,6 @@ window.PROBLEMS = [
  {
   "id": "hexgrid-walks-2017",
   "title": "Hexgrid Walks",
-  "contest": "2017-2018 · Finals #3",
   "difficulty": "Medium",
   "tags": [
    "Grid",
@@ -1463,7 +1439,6 @@ window.PROBLEMS = [
  {
   "id": "fifteen-puzzle-2017",
   "title": "Fifteen Puzzle",
-  "contest": "2017-2018 · Finals #4",
   "difficulty": "Easy",
   "tags": [
    "Grid",
@@ -1525,7 +1500,6 @@ window.PROBLEMS = [
  {
   "id": "look-and-say-2017",
   "title": "Look and Say",
-  "contest": "2017-2018 · Finals #5",
   "difficulty": "Easy",
   "tags": [
    "String"
@@ -1586,7 +1560,6 @@ window.PROBLEMS = [
  {
   "id": "agram-2016",
   "title": "Agram",
-  "contest": "2016-2017 · Contest #1",
   "difficulty": "Easy",
   "tags": [
    "Cards",
@@ -1648,7 +1621,6 @@ window.PROBLEMS = [
  {
   "id": "ascending-2016",
   "title": "Ascending",
-  "contest": "2016-2017 · Contest #2",
   "difficulty": "Medium",
   "tags": [
    "String",
@@ -1710,7 +1682,6 @@ window.PROBLEMS = [
  {
   "id": "lights-out-2016",
   "title": "Lights Out",
-  "contest": "2016-2017 · Contest #3",
   "difficulty": "Easy",
   "tags": [
    "Grid"
@@ -1771,7 +1742,6 @@ window.PROBLEMS = [
  {
   "id": "skyscraper-2016",
   "title": "Skyscraper",
-  "contest": "2016-2017 · Contest #4",
   "difficulty": "Easy",
   "tags": [
    "Brute Force",
@@ -1833,7 +1803,6 @@ window.PROBLEMS = [
  {
   "id": "numbers-2016",
   "title": "Numbers",
-  "contest": "2016-2017 · Finals #1",
   "difficulty": "Medium",
   "tags": [
    "Permutations",
@@ -1863,7 +1832,6 @@ window.PROBLEMS = [
  {
   "id": "panels-2016",
   "title": "Panels",
-  "contest": "2016-2017 · Finals #2",
   "difficulty": "Medium",
   "tags": [
    "Geometry",
@@ -1925,7 +1893,6 @@ window.PROBLEMS = [
  {
   "id": "puzzle-2016",
   "title": "Puzzle",
-  "contest": "2016-2017 · Finals #3",
   "difficulty": "Hard",
   "tags": [
    "Grid",
@@ -1984,7 +1951,6 @@ window.PROBLEMS = [
  {
   "id": "components-2016",
   "title": "Components",
-  "contest": "2016-2017 · Finals #4",
   "difficulty": "Medium",
   "tags": [
    "Graph",
@@ -2046,7 +2012,6 @@ window.PROBLEMS = [
  {
   "id": "ascending-again-2016",
   "title": "Ascending Again",
-  "contest": "2016-2017 · Finals #5",
   "difficulty": "Hard",
   "tags": [
    "Greedy",
@@ -2108,7 +2073,6 @@ window.PROBLEMS = [
  {
   "id": "chmod-2015",
   "title": "Chmod",
-  "contest": "2015-2016 · Contest #1",
   "difficulty": "Easy",
   "tags": [
    "Bits",
@@ -2170,7 +2134,6 @@ window.PROBLEMS = [
  {
   "id": "strings-2015",
   "title": "Strings",
-  "contest": "2015-2016 · Contest #2",
   "difficulty": "Hard",
   "tags": [
    "Simulation",
@@ -2213,7 +2176,6 @@ window.PROBLEMS = [
  {
   "id": "abc-2015",
   "title": "ABC",
-  "contest": "2015-2016 · Contest #3",
   "difficulty": "Medium",
   "tags": [
    "Brute Force",
@@ -2275,7 +2237,6 @@ window.PROBLEMS = [
  {
   "id": "reg-exp-2015",
   "title": "Reg Exp",
-  "contest": "2015-2016 · Contest #4",
   "difficulty": "Medium",
   "tags": [
    "Regular Expressions",
@@ -2313,7 +2274,6 @@ window.PROBLEMS = [
  {
   "id": "booleo-2015",
   "title": "Booleo",
-  "contest": "2015-2016 · Finals #1",
   "difficulty": "Medium",
   "tags": [
    "Boolean Algebra",
@@ -2392,7 +2352,6 @@ window.PROBLEMS = [
  {
   "id": "binary-fractions-2015",
   "title": "Binary Fractions",
-  "contest": "2015-2016 · Finals #2",
   "difficulty": "Medium",
   "tags": [
    "Math",
@@ -2454,7 +2413,6 @@ window.PROBLEMS = [
  {
   "id": "egyptian-multiplication-2015",
   "title": "Egyptian Multiplication",
-  "contest": "2015-2016 · Finals #3",
   "difficulty": "Easy",
   "tags": [
    "Math"
@@ -2555,7 +2513,6 @@ window.PROBLEMS = [
  {
   "id": "uuencode-2015",
   "title": "Uuencode",
-  "contest": "2015-2016 · Finals #4",
   "difficulty": "Medium",
   "tags": [
    "Bits",
