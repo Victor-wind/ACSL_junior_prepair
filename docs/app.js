@@ -93,7 +93,7 @@
   // ---------- list view ----------
   function showList() {
     current = null;
-    document.title = "ACSL Intermediate Practice";
+    document.title = "Coding Practice";
     $("problem-view").hidden = true;
     $("list-view").hidden = false;
     let solved = 0;
@@ -125,7 +125,7 @@
   function showProblem(problem) {
     current = problem;
     solutionRevealed = false;
-    document.title = problem.title + " – ACSL Intermediate Practice";
+    document.title = problem.title + " – Coding Practice";
     $("list-view").hidden = true;
     $("problem-view").hidden = false;
     setLeftTab("description");
