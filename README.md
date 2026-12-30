@@ -1,8 +1,8 @@
-# ACSL_junior_prepair
+# Coding Practice
 
-### ▶ [Try it online: victor-wind.github.io/ACSL_junior_prepair](https://victor-wind.github.io/ACSL_junior_prepair/docs/)
+### ▶ [Try it online](https://victor-wind.github.io/ACSL_junior_prepair/docs/)
 
-A LeetCode-style practice site for past **ACSL Intermediate Division** programming problems,
+A LeetCode-style practice site for past **Intermediate Division** contest programming problems,
 2015-16 through 2019-20 (43 problems). Write a Python `solve(data)` function in the browser,
 **Run** it on the sample cases and **Submit** it against the official test data. Python runs
 client-side with [Pyodide](https://pyodide.org), so there is no server and nothing to install.
@@ -102,4 +102,4 @@ docs/extra-tests.js  extra test cases beyond the official data
 tools/verify.py    checks every reference solution with the same harness
 ```
 
-Problems © American Computer Science League, reproduced for practice.
+Problems reproduced for practice.
