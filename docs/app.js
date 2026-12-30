@@ -105,7 +105,6 @@
       return `<tr data-id="${p.id}">
         <td>${icon}</td>
         <td class="title">${i + 1}. ${esc(p.title)}</td>
-        <td class="muted">${esc(p.contest)}</td>
         <td class="diff-${p.difficulty}">${p.difficulty}</td>
         <td>${p.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</td>
       </tr>`;
